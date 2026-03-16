@@ -1,0 +1,13 @@
+library(pairwiseCI)
+library(dplyr)
+data <- read.csv(file.choose(), na.strings = c("", "NA"))
+attach(data)
+data %>% group_by(period) %>% summarize(n = length(distance), mean = mean(distance), sd = sd(distance))
+data %>% group_by(planeColor) %>% summarize(n = length(distance), mean = mean(distance), sd = sd(distance))
+boxplot(distance ~ period, horizontal = TRUE)
+t.test(distance ~ period)
+anova <- aov(distance ~ planeColor)
+summary(anova)
+pairwiseCI(distance ~ planeColor, data = data,
+           method = "Param.diff", conf.level = 0.95, var.equal = TRUE)
+pairwise.t.test(distance, planeColor, p.adj = "bonferroni")

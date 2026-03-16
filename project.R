@@ -1,0 +1,18 @@
+calories <- c(5, 160, 50, 370)
+fat <- c(0, 3, 0, 16)
+taste <- c("Sweet", "Savory", "Neutral", "Sweet")
+factorTaste <- factor(taste)
+summary(factorTaste)
+myMatrix <- matrix(c(calories, fat, taste), byrow=FALSE, nrow=4)
+foodNames <- c("Sparkling Ice Lemonade", "Premier Protein", "Coconut Water", "Starbucks Hot Chocolate")
+rownames(myMatrix) <- foodNames
+colnames(myMatrix) <- c("calories", "fat", "taste")
+print(myMatrix)
+print(myMatrix[,2])
+print(myMatrix[calories<200,])
+food_df <- data.frame(calories, fat, taste)
+print(food_df)
+print(food_df$calories)
+print(food_df[,1 ])
+sweet_drinks <- food_df[food_df$taste == "Sweet", ]
+print(sweet_drinks)

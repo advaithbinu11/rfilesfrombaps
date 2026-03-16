@@ -1,0 +1,50 @@
+In 2017, there were just over 150 “Thrill” roller coaster rides in the United States.  The data frame “Project 4 Roller Coasters.csv” contains data for these roller coasters.
+ 
+1.  Write the code needed to bring the .csv file into your R environment.  Be sure to tell R which character strings to identify as NA.  This is a good time to look at the data frame to see which variables are available to you.
+
+Done
+ 
+2.  Using the which() function, write the code needed to create a new data frame that contains only roller coasters with maximum speeds over 50 miles per hour. 
+ 
+Verify:  Make a quick graph.  Copy and paste the graph here.
+
+Done
+ 
+3.  We will be using the categorical variables type and design in the next problem.  Make factored versions of these variables, adding them to the data frame.
+ 
+Verify:  How do you know that you were successful?  Explain in a sentence or two.
+
+The number of variables in the data frame went up by two.
+ 
+4.  Using the subset() function, write the code needed to create a new data frame that contains only wooden, sit-down roller coasters.
+ 
+
+
+Verify:  Make a table of the type of roller coaster and a table of the design of roller coaster.  Include a screenshot of the tables.
+
+
+ 
+5.  Use ifelse() to create a new categorical variable that describes the height of the roller coaster.  Label roller coasters that are taller than 61 feet as “tall” and all other roller coasters “short”.  This new variable should be created in the original data frame.
+ 
+Verify:  Make a quick graph of the new categorical variable.  Copy and paste it here.
+
+
+ 
+6.  Use variable assignment (NOT ifelse()) to create a new categorical variable that describes how old the roller coaster is.  Label roller coasters that were built before 1960 as “very old”, roller coasters built between 1960 and 2010 (inclusive) as “old”, and roller coasters that were built after 2010 as “new”.  This new variable should be created in the original data frame.
+ 
+Verify:  Make a quick graph of the new categorical variable.  Copy and paste it here.
+
+
+
+7.  What proportion of the roller coasters built after 1990 were built out of wood? 
+Your code sequence must include the length() function.  Include a screenshot of the output.
+
+
+ 
+8.  Mad Libs! (Stats Edition)  Fill in the blanks to make your own question about roller coasters:
+ 
+What proportion of ____________________ were ___________________________?
+                           	      (subgroup of the data)         	   (category of one of the variables)
+ 
+You may use any code sequence you’d like, as long as it only includes code that we learned together in class.  Include a screenshot of the output.
+ 

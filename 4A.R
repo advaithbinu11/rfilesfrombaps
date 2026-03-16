@@ -1,0 +1,23 @@
+gtky <- read.csv(file.choose(), na.strings = c("","NA"))
+attach(gtky)
+gtkyChong <- gtky[which(teacher == "Chong"), ]
+plot(factor(gtkyChong$teacher))
+hist(gtkyChong$texts)
+mean(gtkyChong$texts, na.rm=TRUE)
+gtky$genFac <- factor(gtky$gender)
+attach(gtky)
+plot(shoes, friends, col = genFac, pch = 19)
+newdf  <-  subset(gtky, gender == "Male" & grade == "Senior")
+attach(newdf)
+table(gender, grade)
+mdf <- subset(gtky, !is.na(mathThis) & mathThis!="No other math class")
+mdff <- factor(mdf$mathThis)
+print(mdff)
+plot(mdff)
+gtky$friCat[gtky$friends <= 1000] <- "normal"
+gtky$friCat[gtky$friends > 1000] <- "uber social"
+attach(gtky)
+plot(factor(gtky$friCat))
+gtky$teacherNum <- ifelse(teacher == "Chong", 1, 0)
+print(sum(gtky$teacherNum,na.rm = TRUE))
+print(mean(gtky$teacherNum,na.rm = TRUE))
